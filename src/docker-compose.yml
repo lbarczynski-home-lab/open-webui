@@ -99,7 +99,7 @@ services:
 
     redis:
         container_name: openwebui_redis
-        image: redis:8.10.3
+        image: redis:8.12.2
         volumes:
             - redis:/data
         networks:
