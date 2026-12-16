@@ -1,6 +1,6 @@
 # Open WebUI
 
-> Version: `v0.14.0` | Images: `ghcr.io/open-webui/open-webui:v0.14.0`, `chromadb/chroma:1.5.9`, `postgres:17.12`, `redis:8.12.2`, `ghcr.io/open-webui/open-terminal:0.19.1` | Upstream: <https://github.com/open-webui/open-webui>
+> Version: `v0.14.0` | Images: `ghcr.io/open-webui/open-webui:v0.14.0`, `chromadb/chroma:1.5.9`, `postgres:17.12`, `redis:8.12.2`, `ghcr.io/open-webui/open-terminal:0.19.3` | Upstream: <https://github.com/open-webui/open-webui>
 
 Self-hosted AI workspace (`Chat XBHL`) providing a unified chat, RAG, sandboxed terminal, and Model Context Protocol (MCP) tool interface backed by internal LiteLLM inference and Authelia SSO.
 
